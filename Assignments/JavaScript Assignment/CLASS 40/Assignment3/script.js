@@ -32,12 +32,36 @@ console.log(Math.trunc(4.9));
 console.log(Math.trunc(4.2));
 console.log(Math.trunc(-4.9));
 
-//Math.PI
+//Math.PI & Circumference
 
-const radius = 5;
-const area = Math.PI * radius * radius;
-console.log(area);
-console.log(area.toFixed(2));
+const radius = 7;
+
+const sideA = 3;
+const sideB = 4;
+
+console.log(Math.PI);
+// console.log(Math.abs(Math.PI));
+
+const circumference = 2 * Math.PI * radius;
+console.log(circumference);
+
+//Math.pow()
+
+const square = Math.pow(radius, 2);
+console.log(square);
+
+//Math.sqrt()
+
+const positiveRoot = Math.sqrt(25);
+const negativeRoot = Math.sqrt(-25);
+
+console.log(positiveRoot);
+console.log(negativeRoot);
+
+//Math.cbrt()
+
+const cubeRoot = Math.cbrt(27);
+console.log(cubeRoot);
 
 //Math.hypot()
 
@@ -45,11 +69,9 @@ const a = 3;
 const b = 4;
 console.log(Math.hypot(a, b));
 
-//Math.abs()
-
-console.log(Math.abs(-25));
-console.log(Math.abs(25));
-console.log(Math.abs(-7.5));
+//**
+const power = 5 ** 3;
+console.log(power);
 
 //Math.sign()
 
@@ -57,18 +79,8 @@ console.log(Math.sign(25));
 console.log(Math.sign(-25));
 console.log(Math.sign(0));
 
-//Math.pow()
 
-console.log(Math.pow(2, 3));
-console.log(Math.pow(5, 2));
 
-//Math.sqrt()
 
-console.log(Math.sqrt(25));
-console.log(Math.sqrt(81));
 
-//Math.cbrt()
 
-console.log(Math.cbrt(27));
-console.log(Math.cbrt(64));
-console.log(Math.cbrt(-8));
