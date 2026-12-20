@@ -1,11 +1,11 @@
 import StudentDetails from "../components/StudentDetails"
+import CourseCard from "../components/CourseCard";
 
 const Home = () => {
 
     const RSTCourse = {
-
         Cname: 'Java fullstack Development',
-        Cduration: "200 hrs",
+        Cduration: " 200 hrs Total 2 Hours daily",
     };
 
     return (
