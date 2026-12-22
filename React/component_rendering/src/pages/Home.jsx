@@ -1,4 +1,5 @@
 import Product from "../components/Product";
+import ProductCart from "../components/ProductCart";
 
 const Home = () => {
     function selectedProduct(productName){
@@ -11,6 +12,7 @@ const Home = () => {
         <Product selectedProduct={selectedProduct} pdtName="Laptop"/>
         <Product selectedProduct={selectedProduct} pdtName="Mobile"/>
         <Product selectedProduct={selectedProduct} pdtName="TV"/>
+        <ProductCart selectedProduct={selectedProduct} pdttName="action"/>
       </div>
     </>
   );
