@@ -21,9 +21,9 @@ const Register = () => {
 
   return (
     <>
-      <div className="h-[90vh] flex justify-center  items-center">
-        <div className="w-md h-max p-4 rounded border shadow">
-          <h1 className="text-center text-2xl font-bold uppercase">Register</h1>
+      <div className="h-[90vh] flex justify-center  items-center ">
+        <div className="w-md h-max p-4 rounded border shadow-2xl bg-blue-100 border-gray-300">
+          <h1 className="text-center text-2xl font-bold uppercase text-blue-600">Register</h1>
 
           <form onSubmit={handleSubmit} className="grid gap-3 mt-10">
             <input
@@ -31,7 +31,7 @@ const Register = () => {
               name="userName"
               value={loginData.userName}
               placeholder="Enter your UserName"
-              className="border border-gray-300 p-2 rounded "
+              className="border border-gray-300 p-2 rounded bg-white"
               onChange={handleChange}
             />
             <input
@@ -39,7 +39,7 @@ const Register = () => {
               name="fullName"
               value={loginData.fullName}
               placeholder="Enter your FullName"
-              className="border border-gray-300 p-2 rounded "
+              className="border border-gray-300 p-2 rounded bg-white"
               onChange={handleChange}
             />
             <input
@@ -47,7 +47,7 @@ const Register = () => {
               name="password"
               value={loginData.password}
               placeholder="Your Password"
-              className="border border-gray-300 p-2 rounded "
+              className="border border-gray-300 p-2 rounded bg-white"
               onChange={handleChange}
             />
             <input
@@ -55,12 +55,12 @@ const Register = () => {
               name="phone"
               value={loginData.phone}
               placeholder="Enter your Phone"
-              className="border border-gray-300 p-2 rounded "
+              className="border border-gray-300 p-2 rounded bg-white"
               onChange={handleChange}
             />
             <button
               type="submit"
-              className="w-min border rounded py-2 px-5 bg-blue-600 hover:bg-blue-800 text-white"
+              className="w-full border rounded py-2 px-5 bg-blue-600 hover:bg-blue-800 text-white"
             >
               Register
             </button>
