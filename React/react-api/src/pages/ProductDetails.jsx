@@ -41,7 +41,20 @@ const ProductDetails = () => {
           </div>
         </div>
       ) : (
-        <div>{product.title}</div>
+        <div className="w-full h-[90vh] flex flex-row gap-5 p-5">
+          <div className="h-full w-1/2 border rounded shadow">
+            <img
+              src={product.image}
+              alt=""
+              className="w-full h-full object-contain"
+            />
+          </div>
+          <div className="h-full w-1/2 border rounded shadow p-5">
+            <div className="text-2xl font-bold">{product.title}</div>
+            <br/>
+            {product.description}
+          </div>
+        </div>
       )}
     </>
   );
