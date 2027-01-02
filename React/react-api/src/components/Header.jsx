@@ -3,9 +3,7 @@ import { MdLightMode } from "react-icons/md";
 import { MdDarkMode } from "react-icons/md";
 import { useTheme } from "../context/ThemeContext";
 
-
 const Header = () => {
-
   const { isDark, setIsDark } = useTheme();
 
   console.log(isDark);
@@ -18,8 +16,18 @@ const Header = () => {
         </Link>
 
         <div className="text-white flex gap-5">
-          <Link to={"/products"} className="p-3 rounded border hover:text-green-500 hover:bg-amber-50">Products</Link>
-          <Link to={"/add-product"} className="p-3 rounded border hover:text-green-500 hover:bg-amber-50">Add Product</Link>
+          <Link
+            to={"/products"}
+            className="p-3 rounded border hover:text-green-500 hover:bg-amber-50"
+          >
+            Products
+          </Link>
+          <Link
+            to={"/add-product"}
+            className="p-3 rounded border hover:text-green-500 hover:bg-amber-50"
+          >
+            Add Product
+          </Link>
 
           <div
             className="relative flex gap-6 items-center border px-2 rounded-full w-20"
@@ -28,8 +36,8 @@ const Header = () => {
             <div
               className={`absolute bg-white border w-1/2 h-full rounded-full ${isDark ? "left-1/2" : "left-0"} duration-200`}
             ></div>
-            <MdLightMode className="text-2xl"/>
-            <MdDarkMode className="text-2xl"/>
+            <MdLightMode className="text-2xl" />
+            <MdDarkMode className="text-2xl" />
           </div>
         </div>
       </div>
